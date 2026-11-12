@@ -20,6 +20,6 @@ jobs:
       - name: Checkout Actions Repository
         uses: actions/checkout@v6
       - name: Spell Check Repo
-        uses: crate-ci/typos@bbaefadf97b0ec5fdc942684b647f1a6ab250274 # v1.46.0
+        uses: crate-ci/typos@2611abd15acb0c2e317fb9e45855aabb8b35a414 # v1.52.1
         with:
           config: ./.github/spell-check.toml
